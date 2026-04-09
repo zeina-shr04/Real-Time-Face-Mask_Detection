@@ -12,3 +12,7 @@ The system uses a Deep Learning model to detect whether a person in the live vid
 1. *Clone the repository:*
    ```bash
    git clone [https://github.com/zeina-shr04/Real-Time-Face-Mask-Detection.git]
+
+
+https://github.com/user-attachments/assets/bcc528dc-99dc-40a7-80a3-8c097f4679d0
+
