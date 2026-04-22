@@ -1,6 +1,8 @@
 # Real-Time-Face-Mask_Detection
 This repository contains the code for a Real-Time Face Mask Detection system, developed as part of my internship tasks at *Uneeq Interns*.
 The system uses a Deep Learning model to detect whether a person in the live video stream is wearing a face mask or not in real-time.
+<img width="410" height="581" alt="image" src="https://github.com/user-attachments/assets/cee8375c-77b4-4b9c-9c14-60f7c538afb7" />
+
 #Technologies & Libraries Used
 * *Python*
 * *OpenCV:* For real-time face detection and video streaming.
